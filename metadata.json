@@ -1,0 +1,6 @@
+{
+  "name": "VIVA Consulting",
+  "description": "A high-converting landing page for a consulting company, featuring market growth data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
